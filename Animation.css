@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+position: relative;
+}
+
+.aero{
+    width: 300px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: aero 2s linear 0s  infinite;
+    z-index: 9999;
+    
+    
+    
+}
+
+@keyframes aero {
+    from{ transform: translateX(1200px);
+        
+    }
+    to{
+        transform: translateX(-250px);
+    }
+}
+   
+header img{
+    transform: translate(0px, -250px);
+    position: relative;
+}
+
+.guy{
+     width: 150px;
+    position: absolute;
+    top: 80px;
+    left: 1200px;
+    transition: 10s;
+    animation: guy 10s linear   infinite;
+    z-index: 9999;
+}
+
+@keyframes guy {
+    from{
+        transform: translateX(10px);
+    }
+    to{
+        transform: translateX(-1400px);
+    }
+}
+
+.girl{
+     width: 150px;
+     height: 140px;
+    position: absolute;
+    top: 90px;
+    left: -120px;
+    transition: 10s;
+    animation: girl 10s linear   infinite;
+    z-index: 9999;
+}
+
+@keyframes girl {
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(1400px);
+    }
+}
+
+
+
+
+
+.helicopter{
+      width: 150px;
+    position: absolute;
+    top: 80px;
+    left: 1200px;
+    transition: 10s;
+    animation: helicopter 4s linear   infinite;
+    z-index: 999;
+}
+
+@keyframes helicopter {
+    from{
+transform: translateX(10px);
+    }
+    to{
+transform: translateX(-1300px);
+    }
+}
+
+
+.white{
+    width: 100%;
+    background-color: white;
+    height: 30px;
+     top: -270px;
+     position: relative;
+     z-index: 99;
+}
+
+.byci{
+    width: 150px;
+    position: absolute;
+    top: -90px;
+    left: 1200px;
+    transition: 10s;
+    animation: byci 3s linear infinite;
+    z-index: 9999;
+}
+
+@keyframes byci {
+    from{
+transform: translateX(0px);
+    }
+    to{
+transform: translateX(-1400px);
+    }
+}
+
+.yellow{
+    width: 150px;
+    position: absolute;
+    top: -65px;
+    left: 1200px;
+    transition: 5s;
+    animation: yellow 4s linear  infinite;
+    z-index: 9999;
+}
+
+@keyframes yellow {
+    from{
+transform: translateX(0px);
+    }
+    to{
+transform: translateX(-1400px);
+    }
+}
+
+
+
+
+
+.green{
+    width: 100%;
+    height:15px;
+    background-color: #58f758;
+    transform: translate(0px, -270px);}
+
+.road{
+  width: 100%;
+  height: 150px;
+  position: relative;
+  Top:-270px;
+}
+
+.blue{ width: 150px;
+    position: absolute;
+    top: 265px;
+    left: 1200px;
+    transition: 5s;
+    animation: blue 2s linear  infinite;
+    z-index: 9999;
+}
+
+@keyframes blue {
+    from{
+transform: translateX(0px);
+    }
+    to{
+transform: translateX(-1400px);
+    }
+}
+
+.one-way{
+    position: absolute;
+    top: 270px;
+    left: 230px;
+z-index: 9999;
+}
+
+.one-way2{
+    width: 100px;
+    height: 138px;
+    position: absolute;
+    top: 322px;
+    left: 340px;
+z-index: 9999;
+}
+
+.one-way3{
+    width: 100px;
+    height: 138px;
+    position: absolute;
+    top: 322px;
+    left: 715px;
+z-index: 9999;
+}
+
+.one-way4{
+    width: 100px;
+    height: 138px;
+    position: absolute;
+    top: 322px;
+    left: 1020px;
+z-index: 9999;
+}
+
+
+
+
+
+.arsh{
+    width: 100%;
+    background-color: #313030;
+    height: 50px;
+    transform: translate(0px, -274px);
+}
+
+.road2{
+    width: 100%;
+  height: 170px;
+  position: relative;
+   Top: -290px;
+}
+
+
+.sport{
+     width: 150px;
+    position: absolute;
+    top: 480px;
+    left: -120px;
+    transition: 10s;
+    animation: sport 1s linear   infinite;
+    z-index: 9999;
+}
+
+@keyframes sport {
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(1400px);
+    }
+}
+
+.vehicle{
+     width: 180px;
+     height: 250px;
+    position: absolute;
+    top: 490px;
+    left: -120px;
+    transition: 10s;
+    animation: vehicle 5s linear   infinite;
+    z-index: 9999;
+}
+
+@keyframes vehicle {
+    from{
+        transform: translateX(200px);
+    }
+    to{
+        transform: translateX(1600px);
+    }
+}
+
+.bycicle-man{
+     width: 100px;
+    position: absolute;
+    top: 550px;
+    left: -120px;
+    transition: 10s;
+    animation: bycicle 5s linear   infinite;
+    z-index: 9999;
+}
+
+@keyframes bycicle{
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(1400px);
+    }
+}
+
+.yellow2{
+     width: 170px;
+    position: absolute;
+    top: 545px;
+    left: -120px;
+    transition: 10s;
+    animation: yyellow 3s linear   infinite;
+    z-index: 9999;
+}
+
+
+@keyframes yyellow{
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(2300px);
+    }
+
+}
+ 
